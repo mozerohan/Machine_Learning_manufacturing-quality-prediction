@@ -265,4 +265,4 @@ Removing a container does not remove the Docker image.
 
 ## Disclaimer
 
-This is an educational portfolio project built with synthetic data. Predictions must not be used as the sole basis for manufacturing safety, inspection, or product-release decisions.
+This is a portfolio project built with synthetic data. Predictions must not be used as the sole basis for manufacturing safety, inspection, or product-release decisions.
